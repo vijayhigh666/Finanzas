@@ -1,0 +1,7 @@
+{
+  "appId": "com.patrickcastillo.misfinanzas",
+  "appName": "Mis Finanzas",
+  "webDir": "www",
+  "backgroundColor": "#031636",
+  "android": { "allowMixedContent": false }
+}
